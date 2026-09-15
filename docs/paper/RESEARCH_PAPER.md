@@ -1,6 +1,6 @@
 # Neural-Adaptive Super-Twisting Sliding Mode Control with Control Barrier Functions and Extended State Observers for Precision DC Drives
 
-**Yagnesh Kumar Koduru**  
+**Koduru Yagnesh Kumar**  
 *Independent Researcher*  
 *Email: yagneshkumarkoduru@gmail.com*
 
